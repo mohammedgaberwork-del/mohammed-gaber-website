@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammedgaberwork-del.github.io/mohammed-gaber-website/sitemap.xml
